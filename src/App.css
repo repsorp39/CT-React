@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.meteo-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.meteo-card {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 24px;
+  padding: 2rem;
+  border: 4px black solid;
+
+}
+
+.meteo-card h1 {
+  margin-top: 0;
+  text-align: center;
+  color: #1e293b;
+}
+
+.buttons-controls {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.buttons-controls select {
+  flex: 1;
+  padding: 0.7rem 1.4rem;
+  border-radius: 12px;
+  border: 1px solid gainsboro;
+  background: #f8fafc;
+  font-size: 1rem;
+}
+
+.buttons-controls button {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 1rem;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+.weather-info h2 {
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 1.5rem;
+}
+
+.weather-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.weather-item {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid gainsboro;
+}
+
+.weather-item span {
+  color: #64748b;
+}
+
+.weather-item strong {
+  color: #0f172a;
+  font-size: 1.1rem;
+}
